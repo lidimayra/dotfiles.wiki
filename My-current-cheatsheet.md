@@ -11,6 +11,7 @@
 |`ip`, `ap`  | "inner paragraph", "a paragraph" ("a" includes the newline)                  |
 | `i)`, `a)` | "inner parenthesis", "a parenthesis" (includes the parens)                   |
 | `i'`, `a'` | "inner single quote", "a single quote" (includes the quotes)                 |
+| `gqip`     | format inner paragraph                                                       |
 
 ---
 
