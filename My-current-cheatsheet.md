@@ -25,10 +25,10 @@
 
 ---
 
-|Mapping   | Summary                                                              |
-|----------|----------------------------------------------------------------------|
-| d, or x  | Delete the visual block selection                                    |
-| c	   | Change                                                               |
-| r	   | Replace all characters in the block with the next character you type |
-| I	   | Insert text before the block                                         |
-| A	   | Insert text after the block                                          |
+|Mapping       | Summary                                                              |
+|--------------|----------------------------------------------------------------------|
+| `d`, or `x`  | Delete the visual block selection                                    |
+| `c`	       | Change                                                               |
+| `r`	       | Replace all characters in the block with the next character you type |
+| `I`	       | Insert text before the block                                         |
+| `A`	       | Insert text after the block                                          |
