@@ -22,3 +22,13 @@
 |`gt`	               | Go to next tab (wraps around to beginning)                    |
 |`gT`         	       | Go to previous tab (wraps around to end)                      |
 |`<C-w>T`              | Break the current window out to a new tab                     |
+
+---
+
+|Mapping   | Summary                                                              |
+|----------|----------------------------------------------------------------------|
+| d, or x  | Delete the visual block selection                                    |
+| c	   | Change                                                               |
+| r	   | Replace all characters in the block with the next character you type |
+| I	   | Insert text before the block                                         |
+| A	   | Insert text after the block                                          |
